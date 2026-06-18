@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "student123",
+      "name": "Rahul Sharma",
+      "role": "student",
+      "email": "student@gmail.com",
+      "password": "$2a$10$uoeEj2g9ia.Yj9ngo65lgep6cKxDnM1umhTXlxcDdaEO5gBu2MEoe",
+      "aadhaar": "123456789012",
+      "mobile": "9876543210",
+      "emis": "student123",
+      "grade": "10-A",
+      "studentId": "EMIS-2026-8891",
+      "attendance": 92.5,
+      "academicSummary": {
+        "cgpa": "8.8",
+        "rank": "4th in Class",
+        "completedCredits": "24/24"
+      },
+      "subjectProgress": [
+        { "subject": "Mathematics", "progress": 82, "grade": "A", "teacher": "Mr. K. Sharma" },
+        { "subject": "Science", "progress": 78, "grade": "A-", "teacher": "Mrs. S. Gupta" },
+        { "subject": "Social Studies", "progress": 90, "grade": "A+", "teacher": "Mr. A. Rao" },
+        { "subject": "English", "progress": 85, "grade": "A", "teacher": "Miss L. D'Souza" },
+        { "subject": "Computer Science", "progress": 95, "grade": "O (Outstanding)", "teacher": "Mr. P. Verma" }
+      ],
+      "weeklyScores": [85, 88, 87, 92, 90, 94],
+      "homeworkStatus": {
+        "pending": 2,
+        "completed": 14,
+        "overdue": 0
+      },
+      "examReadiness": 88
+    },
+    {
+      "id": "teacher123",
+      "name": "Mrs. Sonia Sen",
+      "role": "teacher",
+      "email": "teacher@gmail.com",
+      "password": "$2a$10$uoeEj2g9ia.Yj9ngo65lgep6cKxDnM1umhTXlxcDdaEO5gBu2MEoe",
+      "mobile": "9988776655",
+      "emis": "teacher123",
+      "class": "10-A",
+      "school": "St. Xavier's Secondary School",
+      "studentsCount": 42
+    }
+  ]
+}
